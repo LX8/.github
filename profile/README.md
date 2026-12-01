@@ -1,7 +1,7 @@
 # Lx8 Labs
 
 **Small, fast, honest local-first software & open verification research.**  
-Berlin, Germany · [lx8labs.com](https://lx8labs.com) · [LinkedIn (Lx8 Labs)](https://www.linkedin.com/company/lx8labs) · [Founder LinkedIn](https://de.linkedin.com/in/lx8-alexei) · [YouTube](https://www.youtube.com/@lx8labs) · [ORCID 0009-0009-0139-3700](https://orcid.org/0009-0009-0139-3700)
+Berlin, Germany · [lx8labs.com](https://lx8labs.com) · [Investors & Partners](https://lx8labs.com/investors/) · [LinkedIn (Lx8 Labs)](https://www.linkedin.com/company/lx8labs) · [Founder LinkedIn](https://www.linkedin.com/in/lx8-alexei) · [YouTube](https://www.youtube.com/@lx8labs) · [ORCID 0009-0009-0139-3700](https://orcid.org/0009-0009-0139-3700)
 
 ---
 
@@ -20,4 +20,4 @@ Berlin, Germany · [lx8labs.com](https://lx8labs.com) · [LinkedIn (Lx8 Labs)](h
 - **83-Element WEP / Damour–Donoghue Null-Test Audit (v1.0.0, Nov 2026):** [doi:10.5281/zenodo.24473531](https://doi.org/10.5281/zenodo.24473531) — primary-source Weak Equivalence Principle coverage audit & reproducible composition-charge suite (`CONSISTENT-NOT-CONFIRMING`).
 - **Sovereign Local Tooling (Beta):** `aimem` (hybrid vector + FTS5 SQLCipher memory engine & 20-tool MCP server), `Curupira` (proactive macOS/Android security guardian that protects and shields before danger occurs — layered AI-context/sandbox shields, evidence-preserving scans, and owner-confirmed containment), and `Tupã` (local-first personal workspace).
 
-🌐 [lx8labs.com](https://lx8labs.com) · 💼 [linkedin.com/company/lx8labs](https://www.linkedin.com/company/lx8labs) · ▶️ [youtube.com/@lx8labs](https://www.youtube.com/@lx8labs) · ✉️ `hi@lx8labs.com` · Berlin, Germany
+🌐 [lx8labs.com](https://lx8labs.com) · [Investors & Partners](https://lx8labs.com/investors/) · 💼 [linkedin.com/company/lx8labs](https://www.linkedin.com/company/lx8labs) · ▶️ [youtube.com/@lx8labs](https://www.youtube.com/@lx8labs) · ✉️ `hi@lx8labs.com` · Berlin, Germany
