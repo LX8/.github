@@ -1,8 +1,8 @@
-# Contributor Covenant Code of Conduct — LX8 Labs
+# Contributor Covenant Code of Conduct — Lx8 Labs
 
 ## Our Pledge
 
-We as members, contributors, and maintainers of LX8 Labs open-source projects pledge to make participation in our community a harassment-free, honest, and constructive experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
+We as members, contributors, and maintainers of Lx8 Labs open-source projects pledge to make participation in our community a harassment-free, honest, and constructive experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
 ## Our Standards
 

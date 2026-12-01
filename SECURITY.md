@@ -1,6 +1,6 @@
-# Security Policy — LX8 Labs
+# Security Policy — Lx8 Labs
 
-LX8 Labs takes security, privacy, and deterministic verification seriously across all public and private repositories in the `LX8` organization.
+Lx8 Labs takes security, privacy, and deterministic verification seriously across all public and private repositories in the `LX8` organization.
 
 ## Reporting a Vulnerability
 
