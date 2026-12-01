@@ -27,5 +27,5 @@ Instead, report vulnerabilities confidentially via:
 
 ## Scope & Zero-PII Guarantee
 
-- Public repositories under `LX8` (`tupa-epistemic-verifier`, `aimem-open-spec`, `pharos`) are local-first, zero-telemetry projects.
+- Public repositories under `LX8` (`tupa-epistemic-verifier`, `aimem-open-spec`) are local-first, zero-telemetry projects.
 - Never include real personal data, private keys, API tokens, or customer records in bug reports or reproduction fixtures.
