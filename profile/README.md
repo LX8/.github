@@ -21,3 +21,9 @@ Berlin, Germany · [lx8labs.com](https://lx8labs.com) · [Investors & Partners](
 - **Sovereign Local Tooling (Beta):** [aimem](https://lx8labs.com/aimem/) (hybrid vector + `FTS5` SQLCipher memory engine & 20-tool MCP server), [Curupira](https://lx8labs.com/curupira/) (proactive macOS/Android security guardian that protects and shields before danger occurs — layered AI-context/sandbox shields, evidence-preserving scans, and owner-confirmed containment), and [Tupã](https://lx8labs.com/products/) (local-first personal workspace).
 
 🌐 [lx8labs.com](https://lx8labs.com) · 💼 [linkedin.com/company/lx8labs](https://www.linkedin.com/company/lx8labs) · ▶️ [youtube.com/@lx8labs](https://www.youtube.com/@lx8labs) · ✉️ `hi@lx8labs.com` · Berlin, Germany
+
+### Quick Install via Homebrew
+
+```bash
+brew tap LX8/tap && brew install tupa-epistemic-verifier aimem-open-spec
+```
