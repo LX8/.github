@@ -1,0 +1,7 @@
+# Organization-wide backing, investor brief & research links for LX8 Labs.
+# Lights up the GitHub "Sponsor" button across all public github.com/LX8 repos.
+custom:
+  - "https://lx8labs.com/investors/"
+  - "https://lx8labs.com/products/"
+  - "https://lx8labs.com/aimem/"
+  - "https://lx8labs.com/research/"
