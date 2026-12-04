@@ -9,9 +9,23 @@ Berlin, Germany · [Start Here Guide](https://lx8labs.com/guide/) · [lx8labs.co
 
 | Who you are | Best place to click first |
 | :--- | :--- |
-| **Curious student, teacher, or kid** | Explore **[lx8labs.com/guide/](https://lx8labs.com/guide/)** (simple glossary), play with **39 3D algorithms** at **[lx8labs.com/algorithms/](https://lx8labs.com/algorithms/)**, or explore how gravity bends light at **[lx8labs.com/theory/](https://lx8labs.com/theory/)** — 100% free, zero signup, EN / PT-BR / DE. |
-| **Developer or engineer** | Install our free zero-dependency open-source tools below via Homebrew, or read about our local-first beta apps ([aimem](https://lx8labs.com/aimem/), [Curupira](https://lx8labs.com/curupira/), [Tupã Artesão](https://lx8labs.com/tupaide/)). |
+| **Curious student, teacher, or kid** | Explore **[lx8labs.com/guide/](https://lx8labs.com/guide/)** (simple glossary), read **[Our Story & Legends](https://lx8labs.com/story/)**, play with **39 3D algorithms** at **[lx8labs.com/algorithms/](https://lx8labs.com/algorithms/)**, or explore how gravity bends light at **[lx8labs.com/theory/](https://lx8labs.com/theory/)** — 100% free, zero signup, EN / PT-BR / DE. |
+| **Developer or engineer** | Install our free zero-dependency open-source tools below via Homebrew, or read about our local-first beta apps ([aimem](https://lx8labs.com/aimem/), [Curupira](https://lx8labs.com/curupira/), [Tupã Artesão / Tatapy](https://lx8labs.com/tupaide/), [Uirapuru](https://lx8labs.com/events/)). |
 | **Researcher or partner** | Browse our permanent Zenodo papers and honest `[PROVEN]` vs `[OPEN PROBLEM]` audits at **[lx8labs.com/research/](https://lx8labs.com/research/)** and **[lx8labs.com/investors/](https://lx8labs.com/investors/)**. |
+
+---
+
+## Our Story & the Legends Behind Our Names
+
+Lx8 Labs grows out of founder **Alexei Ferreira**'s path from Linux and DevOps systems in São Paulo (**2013**, with the `LX8` GitHub organization dating to **April 2014**) to platform engineering for fintechs, moving to **Berlin in 2020**, pivoting to inspectable local-first AI (**2023–2025**), and launching the Berlin studio and open physics corpus in **2026** *(no corporate founding year is claimed ahead of registration)*. Read the complete timeline and founder story at **[lx8labs.com/story/](https://lx8labs.com/story/)** and **[lx8labs.com/about/](https://lx8labs.com/about/)**.
+
+Rather than naming software after generic acronyms, our family honors **authenticated Brazilian, Amazonian, and Tupi-Guaraní legends** — always paired with plain-language descriptions, primary ethnographic citations, and open cultural stewardship:
+
+- **Tupã** (*Mbyá-Guaraní cosmology — León Cadogan, Ayvu Rapyta, 1959*): Pre-contact regent of the wide seas, rain, storm-lightning, and cooling temperance of the heart.
+- **Curupira** (*Padre José de Anchieta, 1560; Luís da Câmara Cascudo*): Brazil's oldest recorded forest guardian, whose backward-facing feet leave misleading tracks to confound harm — inspiring our proactive user-space security guard.
+- **Tatapy (`Tupã Artesão`)** (*Mbyá-Guaraní tata "fire" + py "hearth/base"*): The ancestral hearth and live forge where code, physics simulations, and engineering artifacts are built locally.
+- **Uirapuru (`LX8 Events`)** (*Amazonian folklore — Câmara Cascudo; Cyphorhinus arada*): The enchanted musician-wren whose flute-like song makes the entire forest fall silent to listen — guiding our live-events and cultural operations platform.
+- **aimem**: Intentionally neutral lowercase ASCII for the open, local-first AI memory protocol (`aimem-open-spec`) shared across 15+ AI tools.
 
 ---
 
