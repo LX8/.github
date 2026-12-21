@@ -57,7 +57,7 @@ brew tap LX8/tap && brew install tupa-epistemic-verifier aimem-open-spec
 
 ## Independent Research, Interactive Book & Private Local Apps
 
-- **[How We Know: A Connected History of Physics, Mathematics and Information](https://howweknow.lx8labs.com/)** — Free interactive book, 5 browser labs, and 20-episode [@lx8labs](https://www.youtube.com/@lx8labs) video series.
+- **[How We Know: A Connected History of Physics, Mathematics and Information](https://howweknow.lx8labs.com/)** — public interactive book, 5 browser labs, and 20-episode [@lx8labs](https://www.youtube.com/@lx8labs) video series.
 - **Reproducible Scientific Verification Corpus:** [doi:10.5281/zenodo.20359705](https://doi.org/10.5281/zenodo.20359705) — deterministic numerical verification, calibration, and anti-hallucination test suites.
 - **Millennium Problems Severe-Testing Audit (v1.2.0, Nov 2026):** [doi:10.5281/zenodo.24465984](https://doi.org/10.5281/zenodo.24465984) — zero-dependency Rust audit (`1/7` solved / `6/7` open lock, `S_Mayo = 1.0000`).
 - **83-Element WEP / Damour–Donoghue Null-Test Audit (v1.0.0, Nov 2026):** [doi:10.5281/zenodo.24473531](https://doi.org/10.5281/zenodo.24473531) — primary-source Weak Equivalence Principle coverage audit (`CONSISTENT-NOT-CONFIRMING`).
