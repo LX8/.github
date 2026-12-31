@@ -35,6 +35,7 @@ Rather than naming software after generic acronyms, our family honors **authenti
 
 | Repository | What it does (in plain words) | Release & Proof |
 | :--- | :--- | :--- |
+| [**zero-trap**](https://github.com/LX8/zero-trap) | Offline zero-dependency Rust CLI (`~450 KiB`, `#![forbid(unsafe_code)]`) + 3 drop-in `SKILL.md` packs + 4-line GitHub SARIF Action. Audits local AI agent configs (`zero-trap audit-agents`), decodes invisible Unicode Tag prompt injections red-handed, and blocks ANSI/OSC 52 tricks, MCPTox tool poisoning, ClickFix droppers, GitHub Actions `run:` injections, malicious build hooks, and live API secret leaks (`22` rules, `30/30` Mayo attacks + `6/6` clean controls in `~1.4 ms`). | `v0.2.0` · `AGPL-3.0-or-later` · [Release](https://github.com/LX8/zero-trap/releases/tag/v0.2.0) · `brew install LX8/tap/zero-trap` |
 | [**tupa-epistemic-verifier**](https://github.com/LX8/tupa-epistemic-verifier) | Offline zero-dependency Rust & WebAssembly Science Referee (`tev`). Catches hidden AI proof shortcuts in Lean 4 repos (~15 ms), audits 3D protein models (AlphaFold 3 / AFDB v6), and checks real-world safety bounds across clean water, medicine, climate, clean energy, bridges, AI fairness, and post-quantum encryption. Self-tested with **533/533** planted error traps across **30/30** engines plus **300** standalone Lean 4 proofs ([Plain-English Proofs](https://github.com/LX8/tupa-epistemic-verifier/blob/main/lean/HUMAN_READABLE_PROOFS.md)). | `v0.21.1` · `AGPL-3.0-or-later` · [DOI](https://doi.org/10.5281/zenodo.24476043) · [Live Playground](https://lx8labs.com/verifier/) |
 | [**aimem-open-spec**](https://github.com/LX8/aimem-open-spec) | The open specification for private, local-first AI memory (`aimem.envelope.v1`). Defines how AI helpers share one encrypted notebook on your own disk via Model Context Protocol (MCP), require Popperian falsifiers before trusting high-confidence claims, adaptively quantize `FP32/Q8/Q4` (`95.45%` token reduction), export W3C `RO-Crate 1.1` `SHA-256` bundles, and block secret leaks before write. | `v0.1.0` · `GPL-3.0-or-later` · [DOI](https://doi.org/10.5281/zenodo.24476260) · [Architecture](https://lx8labs.com/aimem/) |
 
@@ -51,7 +52,7 @@ Rather than naming software after generic acronyms, our family honors **authenti
 ### Quick Install via Homebrew
 
 ```bash
-brew tap LX8/tap && brew install tupa-epistemic-verifier aimem-open-spec
+brew tap LX8/tap && brew install zero-trap tupa-epistemic-verifier aimem-open-spec
 ```
 
 ---
